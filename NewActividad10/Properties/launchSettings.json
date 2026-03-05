@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "NewActividad10": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
